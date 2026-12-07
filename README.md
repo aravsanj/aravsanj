@@ -1,15 +1,18 @@
-<h1 align="center">Hi 👋, I'm Aravind Sanjeev</h1>
-<h3 align="center">A Frontend Engineer</h3>
+# Hi, I'm Aravind Sanjeev
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=aravsanj&label=Profile%20views&color=0e75b6&style=flat" alt="aravsanj" /> </p>
+I'm a frontend engineer and self-directed learner. I build for the web and mobile, and sometimes I write about what I learn along the way.
 
-- Creative Frontend & AI Stack Engineer
+[Portfolio](https://www.aravindsanjeev.com/projects) · [Résumé](https://www.aravindsanjeev.com/resume.pdf) · [Blog](https://www.aravindsanjeev.com/blog) · [LinkedIn](https://www.linkedin.com/in/aravsanj/) · [Email](mailto:hi@aravindsanjeev.com)
 
-- 📝 I try to share what I learn [here](https://www.aravindsanjeev.com/blog)
+## Technical skills
 
-- 💬 Ask me about **Frontend System Design, React, Next.js, TanStack, React Native, TypeScript, JavaScript, Nodejs**
+- **Web development**: TypeScript, JavaScript, React, Next.js, and TanStack.
+- **UI engineering**: Component architecture, responsive CSS, Tailwind CSS, and motion with GSAP.
+- **Mobile development**: React Native and Expo.
+- **APIs and data**: Node.js, REST, GraphQL, Supabase, Contentful, and Strapi.
 
-- 📫 How to reach me **hi@aravindsanjeev.com**
+## Technical write-ups
 
-- 📄 Usually the best place to know more about me is my [personal site](https://www.aravindsanjeev.com/)
-
+- [What Are LLM Tokens? A Complete Beginner’s Guide](https://www.aravindsanjeev.com/llm-tokens-explained)
+- [A Complete Guide to React’s useState Hook](https://www.aravindsanjeev.com/a-complete-guide-to-usestate-hook)
+- [CSS Specificity Scoring System Explained](https://www.aravindsanjeev.com/css-specificity-scoring-system-explained)
